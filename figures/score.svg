@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="569" viewBox="0 0 1120 569" role="img" aria-labelledby="title desc">
+<title id="title">동작 시간을 더해도 오차는 줄지 않았다</title><desc id="desc">평균절대오차(MAE, 점)는 작을수록 좋다. 오른쪽 14시도는 왼쪽 19시도 중 결측이 없는 경우다.</desc>
+<rect x="0" y="0" width="1120" height="569" fill="#FFFFFF" rx="0"/>
+<g font-family="Noto Sans KR, Apple SD Gothic Neo, Malgun Gothic, sans-serif">
+<line x1="44" y1="30" x2="1076" y2="30" stroke="#1A2938" stroke-width="2.5"/>
+<text x="44" y="67" font-size="20" font-weight="700" fill="#09645E" text-anchor="start">남자 도마    /    03     수행 점수 예측</text>
+<text x="44" y="123" font-size="37" font-weight="700" fill="#1A2938" text-anchor="start">동작 시간을 더해도 오차는 줄지 않았다</text>
+<text x="44" y="166" font-size="22" font-weight="400" fill="#4C5C69" text-anchor="start">평균절대오차(MAE, 점)는 작을수록 좋다. 오른쪽 14시도는 왼쪽 19시도 중 결측이 없는 경우다.</text>
+<text x="321" y="234" font-size="22" font-weight="700" fill="#1A2938" text-anchor="start">전체  ·  19시도</text>
+<line x1="321" y1="255" x2="321" y2="453" stroke="#CDD6DC" stroke-width="1.4"/>
+<text x="321" y="480" font-size="19" font-weight="400" fill="#4C5C69" text-anchor="middle">0.0</text>
+<line x1="401" y1="255" x2="401" y2="453" stroke="#CDD6DC" stroke-width="1.4" stroke-dasharray="5 5"/>
+<text x="401" y="480" font-size="19" font-weight="400" fill="#4C5C69" text-anchor="middle">0.1</text>
+<line x1="481" y1="255" x2="481" y2="453" stroke="#CDD6DC" stroke-width="1.4" stroke-dasharray="5 5"/>
+<text x="481" y="480" font-size="19" font-weight="400" fill="#4C5C69" text-anchor="middle">0.2</text>
+<line x1="561" y1="255" x2="561" y2="453" stroke="#CDD6DC" stroke-width="1.4" stroke-dasharray="5 5"/>
+<text x="561" y="480" font-size="19" font-weight="400" fill="#4C5C69" text-anchor="middle">0.3</text>
+<text x="44" y="300" font-size="22" font-weight="500" fill="#1A2938" text-anchor="start">학습 자료 평균</text>
+<rect x="321" y="280" width="191.1" height="24" fill="#627381" rx="0"/>
+<text x="525.1263157894737" y="300" font-size="22" font-weight="700" fill="#627381" text-anchor="start">0.239</text>
+<text x="44" y="366" font-size="22" font-weight="500" fill="#1A2938" text-anchor="start">몸통 기울기</text>
+<rect x="321" y="346" width="193.5" height="24" fill="#09645E" rx="0"/>
+<text x="527.4546765726316" y="366" font-size="22" font-weight="700" fill="#09645E" text-anchor="start">0.242</text>
+<text x="44" y="432" font-size="22" font-weight="500" fill="#1A2938" text-anchor="start">기울기 + 구간 길이</text>
+<rect x="321" y="412" width="212.4" height="24" fill="#A44828" rx="0"/>
+<text x="546.4392857178948" y="432" font-size="22" font-weight="700" fill="#A44828" text-anchor="start">0.266</text>
+<text x="724" y="234" font-size="22" font-weight="700" fill="#1A2938" text-anchor="start">두 구간 모두 관측  ·  14시도</text>
+<line x1="724" y1="255" x2="724" y2="453" stroke="#CDD6DC" stroke-width="1.4"/>
+<text x="724" y="480" font-size="19" font-weight="400" fill="#4C5C69" text-anchor="middle">0.0</text>
+<line x1="804" y1="255" x2="804" y2="453" stroke="#CDD6DC" stroke-width="1.4" stroke-dasharray="5 5"/>
+<text x="804" y="480" font-size="19" font-weight="400" fill="#4C5C69" text-anchor="middle">0.1</text>
+<line x1="884" y1="255" x2="884" y2="453" stroke="#CDD6DC" stroke-width="1.4" stroke-dasharray="5 5"/>
+<text x="884" y="480" font-size="19" font-weight="400" fill="#4C5C69" text-anchor="middle">0.2</text>
+<line x1="964" y1="255" x2="964" y2="453" stroke="#CDD6DC" stroke-width="1.4" stroke-dasharray="5 5"/>
+<text x="964" y="480" font-size="19" font-weight="400" fill="#4C5C69" text-anchor="middle">0.3</text>
+<rect x="724" y="280" width="227.2" height="24" fill="#627381" rx="0"/>
+<text x="964.2285714285714" y="300" font-size="22" font-weight="700" fill="#627381" text-anchor="start">0.284</text>
+<rect x="724" y="346" width="226.4" height="24" fill="#09645E" rx="0"/>
+<text x="963.3830158628571" y="366" font-size="22" font-weight="700" fill="#09645E" text-anchor="start">0.283</text>
+<rect x="724" y="412" width="257" height="24" fill="#A44828" rx="0"/>
+<text x="993.9942544514286" y="432" font-size="22" font-weight="700" fill="#A44828" text-anchor="start">0.321</text>
+<line x1="44" y1="501" x2="1076" y2="501" stroke="#CDD6DC" stroke-width="1.5"/>
+<text x="44" y="542" font-size="20" font-weight="400" fill="#4C5C69" text-anchor="start">Ridge 회귀의 입력은 착지 후 몸통 기울기, 손 지지 시간, 제2비행 시간이다. 두 열의 축은 같다.</text>
+</g>
+</svg>

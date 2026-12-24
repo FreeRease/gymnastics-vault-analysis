@@ -1,0 +1,7 @@
+seed,train,attempts,overlap,both_hand,visible_landing,all_three,known_hand_frames,matched_hand_frames,false_hand_frames
+2026,men,64,4,0,53,0,220,10,16
+2027,men,64,4,0,53,0,220,8,70
+2028,men,64,4,0,53,0,220,11,181
+2026,augmented,64,23,10,53,5,220,64,20
+2027,augmented,64,23,9,53,5,220,64,209
+2028,augmented,64,21,7,53,4,220,51,66

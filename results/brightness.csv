@@ -1,0 +1,3 @@
+model,attempts,held_out_folds,mae,rmse
+train_mean,5,4,0.43520000000000003,0.5894091273847432
+brightness_ridge,5,4,0.5205057031991622,0.7003916434735649

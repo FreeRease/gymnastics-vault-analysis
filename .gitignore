@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.ipynb_checkpoints/
+local/
+data/
+*.npz
+*.npy
+*.pkl
+*.joblib
+*.mp4
+*.avi
+*.jsonl

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="598" viewBox="0 0 1120 598" role="img" aria-labelledby="title desc">
+<title id="title">손은 맞게 찾았지만 착지는 한 프레임 빨랐다</title><desc id="desc">25 fps의 가상 시도다. 판독자가 경계로 허용한 프레임과 모델이 선택한 프레임을 비교한다.</desc>
+<rect x="0" y="0" width="1120" height="598" fill="#FFFFFF" rx="0"/>
+<g font-family="Noto Sans KR, Apple SD Gothic Neo, Malgun Gothic, sans-serif">
+<line x1="44" y1="30" x2="1076" y2="30" stroke="#1A2938" stroke-width="2.5"/>
+<text x="44" y="67" font-size="20" font-weight="700" fill="#09645E" text-anchor="start">남자 도마    /    02     가상 프레임 예시</text>
+<text x="44" y="123" font-size="37" font-weight="700" fill="#1A2938" text-anchor="start">손은 맞게 찾았지만 착지는 한 프레임 빨랐다</text>
+<text x="44" y="166" font-size="22" font-weight="400" fill="#4C5C69" text-anchor="start">25 fps의 가상 시도다. 판독자가 경계로 허용한 프레임과 모델이 선택한 프레임을 비교한다.</text>
+<text x="44" y="237" font-size="19" font-weight="400" fill="#4C5C69" text-anchor="start">프레임</text>
+<text x="207.7" y="237" font-size="18" font-weight="400" fill="#4C5C69" text-anchor="middle">0</text>
+<line x1="190" y1="255" x2="190" y2="426" stroke="#CDD6DC" stroke-width="1"/>
+<line x1="225.4" y1="255" x2="225.4" y2="426" stroke="#CDD6DC" stroke-width="1"/>
+<text x="278.5" y="237" font-size="18" font-weight="400" fill="#4C5C69" text-anchor="middle">2</text>
+<line x1="260.8" y1="255" x2="260.8" y2="426" stroke="#CDD6DC" stroke-width="1"/>
+<line x1="296.2" y1="255" x2="296.2" y2="426" stroke="#CDD6DC" stroke-width="1"/>
+<text x="349.3" y="237" font-size="18" font-weight="400" fill="#4C5C69" text-anchor="middle">4</text>
+<line x1="331.6" y1="255" x2="331.6" y2="426" stroke="#CDD6DC" stroke-width="1"/>
+<line x1="367" y1="255" x2="367" y2="426" stroke="#CDD6DC" stroke-width="1"/>
+<text x="420.09999999999997" y="237" font-size="18" font-weight="400" fill="#4C5C69" text-anchor="middle">6</text>
+<line x1="402.4" y1="255" x2="402.4" y2="426" stroke="#CDD6DC" stroke-width="1"/>
+<line x1="437.79999999999995" y1="255" x2="437.79999999999995" y2="426" stroke="#CDD6DC" stroke-width="1"/>
+<text x="490.9" y="237" font-size="18" font-weight="400" fill="#4C5C69" text-anchor="middle">8</text>
+<line x1="473.2" y1="255" x2="473.2" y2="426" stroke="#CDD6DC" stroke-width="1"/>
+<line x1="508.59999999999997" y1="255" x2="508.59999999999997" y2="426" stroke="#CDD6DC" stroke-width="1"/>
+<text x="561.7" y="237" font-size="18" font-weight="400" fill="#4C5C69" text-anchor="middle">10</text>
+<line x1="544" y1="255" x2="544" y2="426" stroke="#CDD6DC" stroke-width="1"/>
+<line x1="579.4" y1="255" x2="579.4" y2="426" stroke="#CDD6DC" stroke-width="1"/>
+<text x="632.5" y="237" font-size="18" font-weight="400" fill="#4C5C69" text-anchor="middle">12</text>
+<line x1="614.8" y1="255" x2="614.8" y2="426" stroke="#CDD6DC" stroke-width="1"/>
+<line x1="650.2" y1="255" x2="650.2" y2="426" stroke="#CDD6DC" stroke-width="1"/>
+<text x="703.3" y="237" font-size="18" font-weight="400" fill="#4C5C69" text-anchor="middle">14</text>
+<line x1="685.5999999999999" y1="255" x2="685.5999999999999" y2="426" stroke="#CDD6DC" stroke-width="1"/>
+<line x1="721" y1="255" x2="721" y2="426" stroke="#CDD6DC" stroke-width="1"/>
+<text x="774.1" y="237" font-size="18" font-weight="400" fill="#4C5C69" text-anchor="middle">16</text>
+<line x1="756.4" y1="255" x2="756.4" y2="426" stroke="#CDD6DC" stroke-width="1"/>
+<line x1="791.8" y1="255" x2="791.8" y2="426" stroke="#CDD6DC" stroke-width="1"/>
+<text x="844.9" y="237" font-size="18" font-weight="400" fill="#4C5C69" text-anchor="middle">18</text>
+<line x1="827.1999999999999" y1="255" x2="827.1999999999999" y2="426" stroke="#CDD6DC" stroke-width="1"/>
+<line x1="862.6" y1="255" x2="862.6" y2="426" stroke="#CDD6DC" stroke-width="1"/>
+<text x="915.7" y="237" font-size="18" font-weight="400" fill="#4C5C69" text-anchor="middle">20</text>
+<line x1="898" y1="255" x2="898" y2="426" stroke="#CDD6DC" stroke-width="1"/>
+<line x1="933.4" y1="255" x2="933.4" y2="426" stroke="#CDD6DC" stroke-width="1"/>
+<text x="986.5" y="237" font-size="18" font-weight="400" fill="#4C5C69" text-anchor="middle">22</text>
+<line x1="968.8" y1="255" x2="968.8" y2="426" stroke="#CDD6DC" stroke-width="1"/>
+<line x1="1004.1999999999999" y1="255" x2="1004.1999999999999" y2="426" stroke="#CDD6DC" stroke-width="1"/>
+<text x="1057.3" y="237" font-size="18" font-weight="400" fill="#4C5C69" text-anchor="middle">24</text>
+<line x1="1039.6" y1="255" x2="1039.6" y2="426" stroke="#CDD6DC" stroke-width="1"/>
+<line x1="1075" y1="255" x2="1075" y2="426" stroke="#CDD6DC" stroke-width="1"/>
+<text x="44" y="310" font-size="22" font-weight="700" fill="#1A2938" text-anchor="start">판독 범위</text>
+<text x="44" y="395" font-size="22" font-weight="700" fill="#1A2938" text-anchor="start">예측 단계</text>
+<rect x="226.4" y="280" width="68.79999999999998" height="40" fill="#97CDC3" rx="2"/>
+<text x="260.8" y="307" font-size="20" font-weight="700" fill="#143D39" text-anchor="middle">1–2</text>
+<rect x="368" y="280" width="68.79999999999995" height="40" fill="#97CDC3" rx="2"/>
+<text x="402.4" y="307" font-size="20" font-weight="700" fill="#143D39" text-anchor="middle">5–6</text>
+<rect x="934.4" y="280" width="68.79999999999995" height="40" fill="#97CDC3" rx="2"/>
+<text x="968.8" y="307" font-size="20" font-weight="700" fill="#143D39" text-anchor="middle">21–22</text>
+<rect x="191" y="362" width="68.80000000000001" height="49" fill="#E6EBEF" rx="1"/>
+<text x="225.4" y="395" font-size="20" font-weight="700" fill="#4C5C69" text-anchor="middle">이전</text>
+<rect x="261.8" y="362" width="139.59999999999997" height="49" fill="#09645E" rx="1"/>
+<text x="331.6" y="395" font-size="20" font-weight="700" fill="white" text-anchor="middle">손 지지</text>
+<rect x="403.4" y="362" width="493.6" height="49" fill="#C6DAE8" rx="1"/>
+<text x="650.2" y="395" font-size="20" font-weight="700" fill="#1A2938" text-anchor="middle">제2비행</text>
+<rect x="899" y="362" width="175" height="49" fill="#EBD7CA" rx="1"/>
+<text x="986.5" y="395" font-size="20" font-weight="700" fill="#1A2938" text-anchor="middle">착지 후</text>
+<line x1="278.5" y1="323" x2="278.5" y2="359" stroke="#09645E" stroke-width="2"/>
+<line x1="278.5" y1="412" x2="278.5" y2="444" stroke="#09645E" stroke-width="2"/>
+<circle cx="278.5" cy="359" r="4.6" fill="#09645E" stroke="none" stroke-width="0"/>
+<text x="278.5" y="472" font-size="22" font-weight="700" fill="#09645E" text-anchor="middle">접촉 2</text>
+<line x1="420.09999999999997" y1="323" x2="420.09999999999997" y2="359" stroke="#09645E" stroke-width="2"/>
+<line x1="420.09999999999997" y1="412" x2="420.09999999999997" y2="444" stroke="#09645E" stroke-width="2"/>
+<circle cx="420.09999999999997" cy="359" r="4.6" fill="#09645E" stroke="none" stroke-width="0"/>
+<text x="420.09999999999997" y="472" font-size="22" font-weight="700" fill="#09645E" text-anchor="middle">이탈 6</text>
+<line x1="915.7" y1="323" x2="915.7" y2="359" stroke="#A44828" stroke-width="2"/>
+<line x1="915.7" y1="412" x2="915.7" y2="444" stroke="#A44828" stroke-width="2"/>
+<circle cx="915.7" cy="359" r="4.6" fill="#A44828" stroke="none" stroke-width="0"/>
+<text x="915.7" y="472" font-size="22" font-weight="700" fill="#A44828" text-anchor="middle">착지 20</text>
+<line x1="915.7" y1="303" x2="947.1" y2="303" stroke="#A44828" stroke-width="2.5"/>
+<circle cx="915.7" cy="303" r="5" fill="#A44828" stroke="none" stroke-width="0"/>
+<text x="616" y="512" font-size="21" font-weight="400" fill="#4C5C69" text-anchor="middle">허용된 첫 착지 프레임은 21이다. 예측값 20의 오차는 −1프레임이다.</text>
+<line x1="44" y1="530" x2="1076" y2="530" stroke="#CDD6DC" stroke-width="1.5"/>
+<text x="44" y="571" font-size="20" font-weight="400" fill="#4C5C69" text-anchor="start">src/vault_model.py 합성 예시  ·  이탈은 손 지지로 예측한 마지막 프레임의 바로 다음 프레임이다.</text>
+</g>
+</svg>
